@@ -132,6 +132,11 @@
     <Compile Include="Controllers\HomeController.cs" />
     <Compile Include="Controllers\LoanController.cs" />
     <Compile Include="Controllers\MemberController.cs" />
+    <Compile Include="Factories\ILoanFactory.cs" />
+    <Compile Include="Factories\LongTermLoanFactory.cs" />
+    <Compile Include="Factories\ExpressLoanFactory.cs" />
+    <Compile Include="Factories\StandardLoanFactory.cs" />
+    <Compile Include="Factories\LoanFactory.cs" />
     <Compile Include="Filters\AdminOnlyAttribute.cs" />
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>

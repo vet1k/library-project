@@ -1,6 +1,4 @@
-﻿@model Library.Models.Loan
-
-@{
+﻿@{
     ViewBag.Title = "Оформити видачу";
 }
 
@@ -11,19 +9,26 @@
     @Html.AntiForgeryToken()
 
     <div class="form-group">
-        @Html.Label("Книга")
-        @* DropDownList — випадаючий список книг з бази даних *@
-        @Html.DropDownList("BookId", null, "-- Оберіть книгу --", new { @class = "form-control" })
+        <label>Книга</label>
+        @Html.DropDownList("bookId", (SelectList)ViewBag.BookId,
+            "-- Оберіть книгу --", new { @class = "form-control" })
     </div>
 
     <div class="form-group">
-        @Html.Label("Читач")
-        @* DropDownList — випадаючий список читачів з бази даних *@
-        @Html.DropDownList("MemberId", null, "-- Оберіть читача --", new { @class = "form-control" })
+        <label>Читач</label>
+        @Html.DropDownList("memberId", (SelectList)ViewBag.MemberId,
+            "-- Оберіть читача --", new { @class = "form-control" })
+    </div>
+
+    <div class="form-group">
+        <label>Тип видачі</label>
+        @Html.DropDownList("loanType", (SelectList)ViewBag.LoanType,
+            "-- Оберіть тип --", new { @class = "form-control" })
     </div>
 
     <p>
         <button type="submit" class="btn btn-primary">Оформити</button>
-        @Html.ActionLink("Скасувати", "Index", "Loan", null, new { @class = "btn btn-default" })
+        @Html.ActionLink("Скасувати", "Index", "Loan", null,
+            new { @class = "btn btn-default" })
     </p>
 }

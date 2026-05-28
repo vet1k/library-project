@@ -3,9 +3,6 @@ using System.ComponentModel.DataAnnotations;
 
 namespace Library.Models
 {
-    /// <summary>
-    /// Модель видачі книги
-    /// </summary>
     public class Loan
     {
         public int Id { get; set; }
@@ -14,7 +11,6 @@ namespace Library.Models
         [Display(Name = "Книга")]
         public int BookId { get; set; }
 
-        // Навігаційна властивість — завантажує повний обєкт книги
         [Display(Name = "Книга")]
         public virtual Book Book { get; set; }
 
@@ -22,7 +18,6 @@ namespace Library.Models
         [Display(Name = "Читач")]
         public int MemberId { get; set; }
 
-        // Навігаційна властивість — завантажує повний обєкт читача
         [Display(Name = "Читач")]
         public virtual Member Member { get; set; }
 
@@ -43,5 +38,9 @@ namespace Library.Models
 
         [Display(Name = "Повернуто")]
         public bool IsReturned { get; set; }
+
+        // Тип видачі — Standard, Express, LongTerm
+        [Display(Name = "Тип видачі")]
+        public string LoanType { get; set; }
     }
 }

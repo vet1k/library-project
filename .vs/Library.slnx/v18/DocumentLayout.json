@@ -7,123 +7,143 @@
       "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\loan\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\loan\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\loan\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\loan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\loan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\loan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\member\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\member\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\loan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\loan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\loan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\factories\\loanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\factories\\loanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\factories\\iloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\factories\\iloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\factories\\longtermloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\factories\\longtermloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\factories\\expressloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\factories\\expressloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\factories\\standardloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\factories\\standardloanfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\membercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\filters\\adminonlyattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\models\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\member\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\member\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\member\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|d:\\ootrps\\library\\library\\views\\loan\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|D:\\OOTRPS\\Library\\library\\views\\loan\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B5EE3B85-67ED-4695-BA2D-D325B3ED6FF9}|Library\\Library.csproj|solutionrelative:library\\views\\loan\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
@@ -137,90 +157,90 @@
           "SelectedChildIndex": 9,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AdminOnlyAttribute.cs",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Filters\\AdminOnlyAttribute.cs",
-              "RelativeDocumentMoniker": "Library\\Filters\\AdminOnlyAttribute.cs",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Filters\\AdminOnlyAttribute.cs",
-              "RelativeToolTip": "Library\\Filters\\AdminOnlyAttribute.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T12:01:52.613Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Web.config",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Web.config",
-              "RelativeDocumentMoniker": "Library\\Views\\Web.config",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Web.config",
-              "RelativeToolTip": "Library\\Views\\Web.config",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBUAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-05-25T11:47:58.143Z",
-              "EditorCaption": ""
-            },
-            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MemberController.cs",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Controllers\\MemberController.cs",
-              "RelativeDocumentMoniker": "Library\\Controllers\\MemberController.cs",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Controllers\\MemberController.cs",
-              "RelativeToolTip": "Library\\Controllers\\MemberController.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAmwF8AAAABAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "ILoanFactory.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Factories\\ILoanFactory.cs",
+              "RelativeDocumentMoniker": "Library\\Factories\\ILoanFactory.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Factories\\ILoanFactory.cs",
+              "RelativeToolTip": "Library\\Factories\\ILoanFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-24T23:30:25.748Z",
+              "WhenOpened": "2026-05-28T11:23:56.329Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
+              "Title": "LoanFactory.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Factories\\LoanFactory.cs",
+              "RelativeDocumentMoniker": "Library\\Factories\\LoanFactory.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Factories\\LoanFactory.cs",
+              "RelativeToolTip": "Library\\Factories\\LoanFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:06:32.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Create.cshtml",
+              "RelativeDocumentMoniker": "Library\\Views\\Loan\\Create.cshtml",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Create.cshtml",
+              "RelativeToolTip": "Library\\Views\\Loan\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T00:11:31.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Models\\Loan.cs",
+              "RelativeDocumentMoniker": "Library\\Models\\Loan.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Models\\Loan.cs",
+              "RelativeToolTip": "Library\\Models\\Loan.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:08:09.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "LoanController.cs",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Controllers\\LoanController.cs",
               "RelativeDocumentMoniker": "Library\\Controllers\\LoanController.cs",
               "ToolTip": "D:\\OOTRPS\\Library\\Library\\Controllers\\LoanController.cs",
               "RelativeToolTip": "Library\\Controllers\\LoanController.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAmwGIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA9wGUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-24T23:30:38.606Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "BookController.cs",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Controllers\\BookController.cs",
-              "RelativeDocumentMoniker": "Library\\Controllers\\BookController.cs",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Controllers\\BookController.cs",
-              "RelativeToolTip": "Library\\Controllers\\BookController.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAmwF4AAAABAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Models\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "Library\\Models\\LibraryContext.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Models\\LibraryContext.cs",
+              "RelativeToolTip": "Library\\Models\\LibraryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-24T23:30:08.119Z",
+              "WhenOpened": "2026-05-25T00:32:32.277Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Library\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Library\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAwwDkAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-24T23:56:42.028Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Book\\Index.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Book\\Index.cshtml",
@@ -233,7 +253,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Home\\Index.cshtml",
@@ -259,7 +279,132 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Index.cshtml",
+              "RelativeDocumentMoniker": "Library\\Views\\Loan\\Index.cshtml",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Index.cshtml",
+              "RelativeToolTip": "Library\\Views\\Loan\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T00:08:55.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Details.cshtml",
+              "RelativeDocumentMoniker": "Library\\Views\\Loan\\Details.cshtml",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Details.cshtml",
+              "RelativeToolTip": "Library\\Views\\Loan\\Details.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAswDUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T00:09:18.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LongTermLoanFactory.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Factories\\LongTermLoanFactory.cs",
+              "RelativeDocumentMoniker": "Library\\Factories\\LongTermLoanFactory.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Factories\\LongTermLoanFactory.cs",
+              "RelativeToolTip": "Library\\Factories\\LongTermLoanFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:15:58.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExpressLoanFactory.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Factories\\ExpressLoanFactory.cs",
+              "RelativeDocumentMoniker": "Library\\Factories\\ExpressLoanFactory.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Factories\\ExpressLoanFactory.cs",
+              "RelativeToolTip": "Library\\Factories\\ExpressLoanFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:08:41.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StandardLoanFactory.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Factories\\StandardLoanFactory.cs",
+              "RelativeDocumentMoniker": "Library\\Factories\\StandardLoanFactory.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Factories\\StandardLoanFactory.cs",
+              "RelativeToolTip": "Library\\Factories\\StandardLoanFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:07:26.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Web.config",
+              "RelativeDocumentMoniker": "Library\\Views\\Web.config",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Web.config",
+              "RelativeToolTip": "Library\\Views\\Web.config",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-25T11:47:58.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminOnlyAttribute.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Filters\\AdminOnlyAttribute.cs",
+              "RelativeDocumentMoniker": "Library\\Filters\\AdminOnlyAttribute.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Filters\\AdminOnlyAttribute.cs",
+              "RelativeToolTip": "Library\\Filters\\AdminOnlyAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T12:01:52.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "Library\\Controllers\\MemberController.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "Library\\Controllers\\MemberController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:30:25.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Library\\Controllers\\BookController.cs",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Library\\Controllers\\BookController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAmwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:30:08.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Library\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Library\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwDkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T23:56:42.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "AccessDenied.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Account\\AccessDenied.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Account\\AccessDenied.cshtml",
@@ -267,12 +412,11 @@
               "RelativeToolTip": "Library\\Views\\Account\\AccessDenied.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T11:51:51.153Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T11:51:51.153Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 21,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Member\\Index.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Member\\Index.cshtml",
@@ -280,12 +424,11 @@
               "RelativeToolTip": "Library\\Views\\Member\\Index.cshtml",
               "ViewState": "AgIAAAkAAAAAAAAAAADwvygAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:05:28.802Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:05:28.802Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 20,
               "Title": "Web.config",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Web.config",
               "RelativeDocumentMoniker": "Library\\Web.config",
@@ -298,7 +441,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 22,
               "Title": "AccountController.cs",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "Library\\Controllers\\AccountController.cs",
@@ -306,12 +449,11 @@
               "RelativeToolTip": "Library\\Controllers\\AccountController.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAmwFAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T11:49:41.544Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T11:49:41.544Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 24,
               "Title": "HomeController.cs",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Library\\Controllers\\HomeController.cs",
@@ -319,12 +461,11 @@
               "RelativeToolTip": "Library\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T00:14:13.092Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:14:13.092Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 25,
               "Title": "Book.cs",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Models\\Book.cs",
               "RelativeDocumentMoniker": "Library\\Models\\Book.cs",
@@ -332,12 +473,11 @@
               "RelativeToolTip": "Library\\Models\\Book.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-24T23:03:38.229Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-24T23:03:38.229Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 23,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Member\\Create.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Member\\Create.cshtml",
@@ -345,38 +485,11 @@
               "RelativeToolTip": "Library\\Views\\Member\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:44:28.326Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:44:28.326Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "LibraryContext.cs",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Models\\LibraryContext.cs",
-              "RelativeDocumentMoniker": "Library\\Models\\LibraryContext.cs",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Models\\LibraryContext.cs",
-              "RelativeToolTip": "Library\\Models\\LibraryContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T00:32:32.277Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Loan.cs",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Models\\Loan.cs",
-              "RelativeDocumentMoniker": "Library\\Models\\Loan.cs",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Models\\Loan.cs",
-              "RelativeToolTip": "Library\\Models\\Loan.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA1wC4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-24T23:08:09.189Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 26,
               "Title": "Member.cs",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Models\\Member.cs",
               "RelativeDocumentMoniker": "Library\\Models\\Member.cs",
@@ -384,38 +497,11 @@
               "RelativeToolTip": "Library\\Models\\Member.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-24T23:06:03.662Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-24T23:06:03.662Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Details.cshtml",
-              "RelativeDocumentMoniker": "Library\\Views\\Loan\\Details.cshtml",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Details.cshtml",
-              "RelativeToolTip": "Library\\Views\\Loan\\Details.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAADwvyUAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:09:18.086Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Index.cshtml",
-              "RelativeDocumentMoniker": "Library\\Views\\Loan\\Index.cshtml",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Index.cshtml",
-              "RelativeToolTip": "Library\\Views\\Loan\\Index.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAADwvyUAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:08:55.784Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 27,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Member\\Delete.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Member\\Delete.cshtml",
@@ -423,12 +509,11 @@
               "RelativeToolTip": "Library\\Views\\Member\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:46:00.92Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:46:00.92Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 28,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Member\\Details.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Member\\Details.cshtml",
@@ -436,12 +521,11 @@
               "RelativeToolTip": "Library\\Views\\Member\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:06:40.785Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:06:40.785Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 29,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Member\\Edit.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Member\\Edit.cshtml",
@@ -449,12 +533,11 @@
               "RelativeToolTip": "Library\\Views\\Member\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:45:23.665Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:45:23.665Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 30,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Book\\Details.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Book\\Details.cshtml",
@@ -462,12 +545,11 @@
               "RelativeToolTip": "Library\\Views\\Book\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:03:05.174Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:03:05.174Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 31,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Book\\Delete.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Book\\Delete.cshtml",
@@ -475,12 +557,11 @@
               "RelativeToolTip": "Library\\Views\\Book\\Delete.cshtml",
               "ViewState": "AgIAAAYAAAAAAAAAAADwvyUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:39:42.107Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:39:42.107Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 32,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Book\\Create.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Book\\Create.cshtml",
@@ -488,25 +569,11 @@
               "RelativeToolTip": "Library\\Views\\Book\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:37:02.566Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:37:02.566Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Create.cshtml",
-              "RelativeDocumentMoniker": "Library\\Views\\Loan\\Create.cshtml",
-              "ToolTip": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Create.cshtml",
-              "RelativeToolTip": "Library\\Views\\Loan\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:11:31.49Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 33,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Book\\Edit.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Book\\Edit.cshtml",
@@ -514,12 +581,11 @@
               "RelativeToolTip": "Library\\Views\\Book\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:37:36.833Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:37:36.833Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 34,
               "Title": "RouteConfig.cs",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\App_Start\\RouteConfig.cs",
               "RelativeDocumentMoniker": "Library\\App_Start\\RouteConfig.cs",
@@ -527,12 +593,11 @@
               "RelativeToolTip": "Library\\App_Start\\RouteConfig.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-25T00:58:29.28Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:58:29.28Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 35,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\OOTRPS\\Library\\Library\\Views\\Loan\\Delete.cshtml",
               "RelativeDocumentMoniker": "Library\\Views\\Loan\\Delete.cshtml",
@@ -540,8 +605,7 @@
               "RelativeToolTip": "Library\\Views\\Loan\\Delete.cshtml",
               "ViewState": "AgIAAAsAAAAAAAAAAADwvyQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-25T00:49:11.434Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-25T00:49:11.434Z"
             },
             {
               "$type": "Bookmark",

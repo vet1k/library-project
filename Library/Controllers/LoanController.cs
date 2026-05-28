@@ -1,4 +1,5 @@
-﻿using Library.Filters;
+﻿using Library.Factories;
+using Library.Filters;
 using Library.Models;
 using System;
 using System.Data.Entity;
@@ -11,7 +12,6 @@ namespace Library.Controllers
     {
         private LibraryContext db = new LibraryContext();
 
-        // Переглядати видачі може тільки залогінений
         [Authorize]
         public ActionResult Index()
         {
@@ -27,34 +27,38 @@ namespace Library.Controllers
             return View(loan);
         }
 
-        // Оформляти видачу може будь-який залогінений
         [Authorize]
         public ActionResult Create()
         {
             ViewBag.BookId = new SelectList(db.Books, "Id", "Title");
             ViewBag.MemberId = new SelectList(db.Members, "Id", "LastName");
+            ViewBag.LoanType = new SelectList(new[]
+            {
+                new { Value = "Standard", Text = "Стандартна (14 днів)" },
+                new { Value = "Express", Text = "Термінова (3 дні)" },
+                new { Value = "LongTerm", Text = "Довгострокова (30 днів)" }
+            }, "Value", "Text");
             return View();
         }
 
         [HttpPost]
         [Authorize]
-        public ActionResult Create(Loan loan)
+        public ActionResult Create(int bookId, int memberId, string loanType)
         {
-            if (ModelState.IsValid)
-            {
-                loan.LoanDate = DateTime.Now;
-                loan.DueDate = DateTime.Now.AddDays(14);
-                loan.IsReturned = false;
-                db.Loans.Add(loan);
-                db.SaveChanges();
-                return RedirectToAction("Index");
-            }
-            ViewBag.BookId = new SelectList(db.Books, "Id", "Title");
-            ViewBag.MemberId = new SelectList(db.Members, "Id", "LastName");
-            return View(loan);
+            // Отримуємо потрібну фабрику залежно від типу
+            ILoanFactory factory = LoanFactory.GetFactory(loanType);
+
+            // Фабрика створює видачу з правильним терміном
+            Loan loan = factory.CreateLoan(bookId, memberId);
+
+            // Зберігаємо тип видачі
+            loan.LoanType = loanType;
+
+            db.Loans.Add(loan);
+            db.SaveChanges();
+            return RedirectToAction("Index");
         }
 
-        // Повертати книгу може будь-який залогінений
         [Authorize]
         public ActionResult Return(int id)
         {
@@ -68,7 +72,6 @@ namespace Library.Controllers
             return RedirectToAction("Index");
         }
 
-        // Видаляти може тільки адмін
         [AdminOnly]
         public ActionResult Delete(int id)
         {

@@ -16,6 +16,22 @@
     <dt>Читач</dt>
     <dd>@Html.DisplayFor(m => m.Member.LastName) @Html.DisplayFor(m => m.Member.FirstName)</dd>
 
+    <dt>Тип видачі</dt>
+    <dd>
+        @switch (Model.LoanType)
+        {
+            case "Express":
+                <span class="label label-danger">Термінова (3 дні)</span>
+                break;
+            case "LongTerm":
+                <span class="label label-info">Довгострокова (30 днів)</span>
+                break;
+            default:
+                <span class="label label-success">Стандартна (14 днів)</span>
+                break;
+        }
+    </dd>
+
     <dt>Дата видачі</dt>
     <dd>@Html.DisplayFor(m => m.LoanDate)</dd>
 
@@ -23,7 +39,7 @@
     <dd>@Html.DisplayFor(m => m.DueDate)</dd>
 
     <dt>Дата повернення</dt>
-    <dd>@(Model.ReturnDate.HasValue ? Model.ReturnDate.Value.ToString() : "Ще не повернута")</dd>
+    <dd>@(Model.ReturnDate.HasValue ? Model.ReturnDate.Value.ToString("dd.MM.yyyy") : "Ще не повернута")</dd>
 
     <dt>Статус</dt>
     <dd>@(Model.IsReturned ? "Повернуто" : "Не повернуто")</dd>

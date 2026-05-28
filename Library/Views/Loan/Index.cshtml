@@ -7,7 +7,10 @@
 <h2>Список видач</h2>
 
 <p>
-    @Html.ActionLink("Оформити видачу", "Create", "Loan", null, new { @class = "btn btn-primary" })
+    @if (Request.IsAuthenticated)
+    {
+        @Html.ActionLink("Оформити видачу", "Create", "Loan", null, new { @class = "btn btn-primary" })
+    }
 </p>
 
 <table class="table table-bordered table-hover">
@@ -15,6 +18,7 @@
         <tr>
             <th>Книга</th>
             <th>Читач</th>
+            <th>Тип видачі</th>
             <th>Дата видачі</th>
             <th>Повернути до</th>
             <th>Статус</th>
@@ -25,21 +29,36 @@
         @foreach (var loan in Model)
         {
             <tr>
-                @* Тепер показуємо назву книги і прізвище читача замість Id *@
                 <td>@Html.DisplayFor(m => loan.Book.Title)</td>
                 <td>@Html.DisplayFor(m => loan.Member.LastName)</td>
+                <td>
+                    @* Показуємо тип видачі українською *@
+                    @switch (loan.LoanType)
+                    {
+                        case "Express":
+                            <span class="label label-danger">Термінова</span>
+                            break;
+                        case "LongTerm":
+                            <span class="label label-info">Довгострокова</span>
+                            break;
+                        default:
+                            <span class="label label-success">Стандартна</span>
+                            break;
+                    }
+                </td>
                 <td>@Html.DisplayFor(m => loan.LoanDate)</td>
                 <td>@Html.DisplayFor(m => loan.DueDate)</td>
-                <td>
-                    @(loan.IsReturned ? "Повернуто" : "Не повернуто")
-                </td>
+                <td>@(loan.IsReturned ? "Повернуто" : "Не повернуто")</td>
                 <td>
                     @Html.ActionLink("Детальніше", "Details", "Loan", new { id = loan.Id }, new { @class = "btn btn-info btn-sm" })
                     @if (!loan.IsReturned)
                     {
                         @Html.ActionLink("Повернути", "Return", "Loan", new { id = loan.Id }, new { @class = "btn btn-warning btn-sm" })
                     }
-                    @Html.ActionLink("Видалити", "Delete", "Loan", new { id = loan.Id }, new { @class = "btn btn-danger btn-sm" })
+                    @if (Session["Role"] != null && Session["Role"].ToString() == "Admin")
+                    {
+                        @Html.ActionLink("Видалити", "Delete", "Loan", new { id = loan.Id }, new { @class = "btn btn-danger btn-sm" })
+                    }
                 </td>
             </tr>
         }
