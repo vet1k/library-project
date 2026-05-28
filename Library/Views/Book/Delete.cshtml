@@ -1,0 +1,38 @@
+﻿@model Library.Models.Book
+
+@{
+    ViewBag.Title = "Видалити книгу";
+}
+
+<h2>Видалити книгу?</h2>
+
+<p class="text-danger">Ви впевнені що хочете видалити цю книгу?</p>
+
+<dl class="dl-horizontal">
+    <dt>Назва</dt>
+    <dd>@Html.DisplayFor(m => m.Title)</dd>
+
+    <dt>Автор</dt>
+    <dd>@Html.DisplayFor(m => m.Author)</dd>
+
+    <dt>Рік видання</dt>
+    <dd>@Html.DisplayFor(m => m.Year)</dd>
+
+    <dt>Жанр</dt>
+    <dd>@Html.DisplayFor(m => m.Genre)</dd>
+
+    <dt>Кількість копій</dt>
+    <dd>@Html.DisplayFor(m => m.AvailableCopies)</dd>
+</dl>
+
+@* Форма підтвердження видалення *@
+@using (Html.BeginForm("Delete", "Book", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.Id)
+
+    <p>
+        <button type="submit" class="btn btn-danger">Так, видалити</button>
+        @Html.ActionLink("Скасувати", "Index", "Book", null, new { @class = "btn btn-default" })
+    </p>
+}

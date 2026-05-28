@@ -1,0 +1,37 @@
+﻿@model Library.Models.Loan
+
+@{
+    ViewBag.Title = "Видалити видачу";
+}
+
+<h2>Видалити видачу?</h2>
+
+<p class="text-danger">Ви впевнені що хочете видалити цю видачу?</p>
+
+<dl class="dl-horizontal">
+    <dt>Книга</dt>
+    <dd>@Html.DisplayFor(m => m.Book.Title)</dd>
+
+    <dt>Читач</dt>
+    <dd>@Html.DisplayFor(m => m.Member.LastName) @Html.DisplayFor(m => m.Member.FirstName)</dd>
+
+    <dt>Дата видачі</dt>
+    <dd>@Html.DisplayFor(m => m.LoanDate)</dd>
+
+    <dt>Повернути до</dt>
+    <dd>@Html.DisplayFor(m => m.DueDate)</dd>
+
+    <dt>Статус</dt>
+    <dd>@(Model.IsReturned ? "Повернуто" : "Не повернуто")</dd>
+</dl>
+
+@using (Html.BeginForm("Delete", "Loan", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.Id)
+
+    <p>
+        <button type="submit" class="btn btn-danger">Так, видалити</button>
+        @Html.ActionLink("Скасувати", "Index", "Loan", null, new { @class = "btn btn-default" })
+    </p>
+}
