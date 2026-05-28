@@ -1,0 +1,42 @@
+﻿@model IEnumerable<Library.Models.Book>
+
+@{
+    ViewBag.Title = "Список книг";
+}
+
+<h2>Список книг</h2>
+
+<p>
+    @Html.ActionLink("Додати книгу", "Create", "Book", null, new { @class = "btn btn-success" })
+    @Html.ActionLink("Оформити видачу", "Create", "Loan", null, new { @class = "btn btn-primary" })
+</p>
+
+<table class="table table-bordered table-hover">
+    <thead>
+        <tr>
+            <th>Назва</th>
+            <th>Автор</th>
+            <th>Рік</th>
+            <th>Жанр</th>
+            <th>Доступно копій</th>
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var book in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(m => book.Title)</td>
+                <td>@Html.DisplayFor(m => book.Author)</td>
+                <td>@Html.DisplayFor(m => book.Year)</td>
+                <td>@Html.DisplayFor(m => book.Genre)</td>
+                <td>@Html.DisplayFor(m => book.AvailableCopies)</td>
+                <td>
+                    @Html.ActionLink("Детальніше", "Details", "Book", new { id = book.Id }, new { @class = "btn btn-info btn-sm" })
+                    @Html.ActionLink("Редагувати", "Edit", "Book", new { id = book.Id }, new { @class = "btn btn-warning btn-sm" })
+                    @Html.ActionLink("Видалити", "Delete", "Book", new { id = book.Id }, new { @class = "btn btn-danger btn-sm" })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
